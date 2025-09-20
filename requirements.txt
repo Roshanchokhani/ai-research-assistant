@@ -1,0 +1,20 @@
+# Backend Dependencies
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+groq==0.4.1
+requests==2.31.0
+beautifulsoup4==4.12.2
+selenium==4.15.2
+python-decouple==3.8
+
+# Frontend Dependencies  
+streamlit==1.28.1
+requests==2.31.0
+plotly==5.17.0
+pandas==2.1.3
+
+# Utilities
+python-dotenv==1.0.0
+celery==5.3.4
+redis==5.0.1
